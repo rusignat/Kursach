@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+
+# NuGet Packages
+packages/
+
+# MSTest test Results
+TestResults/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Roslyn caches
+*.ide/
+
+# Windows folder
+Thumbs.db
+Desktop.ini
+
+# IDE-specific files
+.idea/
+*.swp
+*.lock
